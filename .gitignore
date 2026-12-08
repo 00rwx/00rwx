@@ -176,3 +176,6 @@ node_modules/
 .playwright-cli/
 previews/
 out/preview*/
+
+# Claude Code agent worktrees
+.claude/worktrees/
